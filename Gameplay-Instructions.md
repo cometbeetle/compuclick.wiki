@@ -56,10 +56,3 @@ The game is designed to be intuitive to play, and works like this:
   -	High score file corruption detection
   -	Proper handling of window resizing
 
-
-<br><br>
-
-
-**COMPUCLICK**
-
-`© Ethan Mentzer, 2023, University of Rochester.`
