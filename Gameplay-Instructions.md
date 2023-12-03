@@ -4,8 +4,6 @@
 
 ![COMPUCLICK Title Screen](https://raw.githubusercontent.com/cometbeetle/compuclick/main/docs/GitHub-image.PNG)
 
-The project was built with Java version 21 using [IntelliJ IDEA](https://www.jetbrains.com/idea/) by JetBrains. 
-
 ### Instructions
 
 The game is designed to be intuitive to play, and works like this: 
